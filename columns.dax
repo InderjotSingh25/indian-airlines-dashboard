@@ -1,7 +1,0 @@
-// Calculated columns (Table tools > New column)
-
-// On Fact_Airline_Monthly
-Period = DATE('Fact_Airline_Monthly'[Year], 'Fact_Airline_Monthly'[Month], 1)
-
-// On Fact_Total_Monthly
-Period = DATE('Fact_Total_Monthly'[Year], 'Fact_Total_Monthly'[Month], 1)
